@@ -1,0 +1,27 @@
+﻿# 大文件和二进制文件
+*.exe
+*.exe.tar.xz
+*.dll
+*.so
+*.dylib
+*.tar.xz
+*.zip
+*.7z
+
+# 依赖文件夹
+node_modules/
+__pycache__/
+*.pyc
+
+# 环境配置
+.env
+*.log
+
+# Zotero 编译产物
+zotero-main/app/win/*.exe*
+zotero-main/app/mac/
+zotero-main/app/linux/
+
+# IDE
+.vscode/
+.idea/
